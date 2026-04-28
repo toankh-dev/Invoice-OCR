@@ -1,0 +1,16 @@
+# Image processing
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# OCR
+paddlepaddle>=2.5.0
+paddleocr>=2.7.0
+
+# LLM extraction
+google-generativeai>=0.8.0
+
+# Environment
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
